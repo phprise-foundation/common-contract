@@ -1,0 +1,21 @@
+{
+    "name": "phprise/common-contract",
+    "description": "Common contracts to general usage based in OTAKU philosophy",
+    "type": "library",
+    "require": {
+        "php": "^8.4"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Phprise\\Common\\Contract\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "esdras-schonevald",
+            "email": "esdraschonevald@gmail.com"
+        }
+    ],
+    "minimum-stability": "stable"
+}
