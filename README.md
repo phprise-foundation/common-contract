@@ -71,7 +71,7 @@ We follow **The OTAKU Manifesto: Fluid Structure Design**.
 4. **K** - Keep Infrastructure Silent
 5. **U** - Universal Language & Contracts
 
-Please read more about it in [PHILOSOPHY.md](PHILOSOPHY.md).
+Please read more about it in [OTAKU Manifesto](https://otakumanifesto.org/manifesto/).
 
 ## License
 
